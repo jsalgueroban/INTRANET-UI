@@ -1,0 +1,13 @@
+/* Both layers use the existing photo's crop, filters and responsive geometry. */
+img-auto-parallax.depth-image-effect {
+  display: block;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 350ms ease;
+}
+
+img-auto-parallax.depth-image-effect[data-state="ready"] { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  img-auto-parallax.depth-image-effect { display: none; }
+}

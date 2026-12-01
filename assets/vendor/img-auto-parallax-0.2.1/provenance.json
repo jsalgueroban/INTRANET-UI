@@ -1,0 +1,12 @@
+{
+  "package": "img-auto-parallax-cdn",
+  "version": "0.2.1",
+  "resolved": "https://registry.npmjs.org/img-auto-parallax-cdn/-/img-auto-parallax-cdn-0.2.1.tgz",
+  "integrity": "sha512-SzpNe5QAAJwF7MpQG3mRWuBLcKJaE3hYNTGdmm436+tyMzKZZUSXs/qs6Y9eqEcOrho28QOcbePb1JF/rKkXwA==",
+  "files": {
+    "dist-BBuvede8.mjs": "19e677f451c1e68988a6ab3a1db88826346af6cdee6b05ae1c1ce82d8baea8f1",
+    "index.mjs": "05b1cb3fa47a9f2a3a3f75806f83c3f16b64fb4d8949a74da4238834444f0071",
+    "src-BN0Rp6aP.mjs": "d254d0fb66168d1752c80bab72fa893f7b09e18846ef1e0533f3c30b68f0c270"
+  },
+  "mode": "precomputed depth only; model/ONNX/wasm excluded"
+}

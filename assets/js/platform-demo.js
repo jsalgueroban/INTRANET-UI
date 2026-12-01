@@ -6,7 +6,7 @@ try{
   const hub=source.querySelector('[data-platform-hub]');
   if(!hub)throw new Error('No disponible');
   document.body.append(document.importNode(hub,true));
-  await import('./inicio.js?v=9');
+  await import('./inicio.js?v=16');
   status.textContent='Accesos listos';
 }catch{
   status.classList.remove('sr-only');

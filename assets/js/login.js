@@ -71,7 +71,7 @@ const depthSurface = document.querySelector(".archive-shell--selected");
 const precisePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-if (depthSurface && precisePointer.matches && !reducedMotion.matches) {
+if (depthSurface && !depthSurface.querySelector('[data-depth-map]') && precisePointer.matches && !reducedMotion.matches) {
   let frameId = 0;
 
   function setDepth(clientX, clientY) {

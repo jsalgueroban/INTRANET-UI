@@ -11,21 +11,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/foundation.css?v=company-system-14" />
-  <link rel="stylesheet" href="assets/css/inicio.css?v=company-system-14" />
+  <link rel="stylesheet" href="assets/css/inicio.css?v=26" />
   <link rel="stylesheet" href="assets/css/components.css?v=company-system-14" />
   <link rel="stylesheet" href="assets/css/account-tray.css?v=company-system-14" />
   <link rel="stylesheet" href="assets/css/site-header.css?v=company-system-14" />
   <script src="assets/js/site-header.js?v=company-system-17" defer></script>
-  <script src="assets/js/inicio.js?v=9" defer></script>
+  <script src="assets/js/inicio.js?v=17" defer></script>
   <script src="assets/js/account-tray.js?v=3" defer></script>
-<script type="module" src="assets/js/news-home.js?v=20261106e"></script><link rel="stylesheet" href="assets/css/navidad.css?v=20261127"></head>
+<script type="module" src="assets/js/news-home.js?v=20261106e"></script><link rel="stylesheet" href="assets/css/navidad.css?v=20261201k"><link rel="stylesheet" href="assets/css/image-depth.css?v=1" />
+<script type="module" src="assets/js/image-depth.js?v=2"></script>
+</head>
 <body>
   <a class="skip-link" href="#contenido">Ir al contenido</a>
   <div data-site-header></div>
 
   <main id="contenido">
     <section class="hero scroll-scene" aria-labelledby="hero-title" data-scroll-scene>
-      <img class="hero-image" src="assets/art/canopy-banasan-real-v6.png" alt="Camino abierto entre cultivos de banano bajo el cielo" />
+      <img data-depth-map="assets/art/canopy-banasan-real-v6.depth.png" class="hero-image" src="assets/art/canopy-banasan-real-v6.png" alt="Camino abierto entre cultivos de banano bajo el cielo" />
       <div class="hero-wash"></div>
       <div class="hero-content">
         <h1 id="hero-title">Hoy en<br />Banasan.</h1>
@@ -68,6 +70,10 @@
   </main>
 
   <aside class="platform-hub" data-platform-hub>
+    <button class="platform-hub__trigger" type="button" aria-expanded="false" aria-controls="platform-links">
+      <span class="platform-hub__mark"><img src="assets/brand/simbolo-banasan-3d-v2.png" alt="" /></span>
+      <span class="sr-only">Abrir plataformas internas</span>
+    </button>
     <div class="platform-hub__orbit" id="platform-links" aria-hidden="true">
       <a class="platform-link platform-link--one" href="#" aria-label="Abrir SIAL">
         <span class="platform-link__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 5h12v14H6zM9 9h6M9 13h6"/></svg></span>
@@ -86,10 +92,6 @@
         <strong>Gestión humana</strong>
       </a>
     </div>
-    <button class="platform-hub__trigger" type="button" aria-expanded="false" aria-controls="platform-links">
-      <img src="assets/brand/simbolo-banasan-3d-v2.png" alt="" />
-      <span class="sr-only">Abrir plataformas internas</span>
-    </button>
   </aside>
 
   <footer class="site-footer">
@@ -103,5 +105,5 @@
     </div>
     <div class="footer-bottom ui-copyright"><a href="https://www.banasan.com.co/" target="_blank" rel="noreferrer">C.I. Banasan S.A.S © 2026 Todos los derechos reservados</a></div>
   </footer>
-<script type="module" src="assets/js/vacancies-home.js?v=20261106e"></script><script src="assets/js/navidad.js?v=20261127"></script></body>
+<script type="module" src="assets/js/vacancies-home.js?v=20261106e"></script><script src="assets/js/navidad.js?v=20261201m"></script></body>
 </html>
